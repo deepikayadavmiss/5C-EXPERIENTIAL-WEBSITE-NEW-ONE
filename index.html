@@ -3319,8 +3319,8 @@ html,body{background:#0B1733}
   /* STAGE 1 gate: the words are not allowed to start until the photograph has
      actually been decoded and painted. Hard-capped so a slow decode can never
      hold the page hostage. */
-  window.addEventListener('load',function(){
-    var wait=rm?150:1400, fired=false,
+  (function(f){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})(function(){
+    var wait=rm?150:900, fired=false,
         plate=document.querySelector('#hsTrack img');
     function go(){
       if(fired) return; fired=true;
@@ -3765,21 +3765,21 @@ html,body{background:#0B1733}
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/e91ac4f0c14e.webp',
+      embed:'/assets/hero-drone-960.webp',
       alt:"Aerial drone view of the Bryden Darm night concert stage, Delhi Public School" },
 
     { src:'hero/extra-01.webp',
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/bdf368370e2d.webp',
+      embed:'/assets/bdf368370e2d-1920.webp',
       alt:"Invictus 2025 school fest stage under a white tent with a purple light wash" },
 
     { src:'hero/extra-03.webp',
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/1496eb27d435.webp',
+      embed:'/assets/1496eb27d435-1920.webp',
       alt:"Bryden Darm live concert stage with a blue LED curtain and moving lights" },
 
     { src:'hero/wall-02-w1400.webp',
@@ -3800,14 +3800,14 @@ html,body{background:#0B1733}
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/3bae4ced5cf8.webp',
+      embed:'/assets/3bae4ced5cf8-1920.webp',
       alt:"Illuminated beverage-brand entrance arch leading guests through a hotel foyer" },
 
     { src:'hero/wall-11-w1400.webp',
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/415b669bf46c.webp',
+      embed:'/assets/415b669bf46c-1920.webp',
       alt:"Twentieth anniversary ballroom stage with a full-width LED centrepiece under chandeliers" },
 
     { src:'hero/wall-14-w1400.webp',
@@ -3821,7 +3821,7 @@ html,body{background:#0B1733}
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/45160d9d5b30.webp',
+      embed:'/assets/45160d9d5b30-1920.webp',
       alt:"School annual day in an indoor arena under blue truss beams and LED columns" },
 
     { src:'hero/wall-18-w1400.webp',
@@ -3835,7 +3835,7 @@ html,body{background:#0B1733}
       /* INLINED. This prototype travels as one file, so the photograph is
          embedded here too and the path above is only used if you delete
          this line (do that for the WordPress build). */
-      embed:'/assets/f89ec7e2850a.webp',
+      embed:'/assets/f89ec7e2850a-1920.webp',
       alt:"Wide indoor stadium stage under green beams at a company festival" }
   ];
 
