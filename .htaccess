@@ -1,0 +1,13 @@
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(?!\.well-known/) https://5cexperiential.com%{REQUEST_URI} [R=301,L]
+
+# Old WordPress pages go to the new homepage
+RewriteRule ^(privacy-policy|corporate-event-management-in-india|dubai|apply-now|current-openings|life-at-5c|social-events|experiential-marketing|exhibitions-trade-shows|corporate-events|clients|careers|our-work|contacts|what-we-do|about|client-services-representative|client-service-business-development)/?$ / [R=301,L]
+RewriteRule ^(portfolio|us_portfolio_category|category|author)(/.*)?$ / [R=301,L]
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(webp|png|jpg|woff2)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+</IfModule>
